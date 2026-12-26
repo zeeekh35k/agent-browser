@@ -1,0 +1,5 @@
+# Canonical: https://zeeekh35k.github.io/agent-browser/
+User-agent: *
+Allow: /
+
+Sitemap: https://zeeekh35k.github.io/agent-browser/sitemap.xml
